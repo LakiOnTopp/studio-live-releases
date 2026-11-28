@@ -7,13 +7,13 @@
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 122273357,
-  "winSha256": "1393dff1290bfe4d3e3f33e8131190719238d62309d37b59a35f2bab776e065b",
+  "winSize": 122317416,
+  "winSha256": "d1bdb1774771fc198383d6b61cb395201e10910c4d65e54b47527c333a944b0c",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127232507,
-  "macSha256": "ec02a069f7368ff3c439b6b0072f93e732fa9c6bdfc1a399e4fc8080b6573168"
+  "macSize": 127231369,
+  "macSha256": "57ea54b19216fd875ee1182d48c27e3d55c6a3f8750a0053c1a29e340a33a709"
 }
