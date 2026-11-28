@@ -1,20 +1,20 @@
 {
-  "version": "1.0.0",
-  "notes": "```diff\n@@ Studio Live 1.0.0 — sécurité & stabilité @@\n\n+ SÉCURITÉ : un site web ne peut plus piloter le Studio\n+   (reset, changement de compte TikTok, faux bugs → bloqués)\n+   Seuls le Studio, OBS et LIVE Studio peuvent lui parler\n\n+ Port 8787 déjà pris : le Studio passe sur 8788…8799\n+   et affiche le nouveau lien OBS au lieu de se fermer\n+ Erreurs de démarrage : vraie fenêtre d'explication\n\n+ MAJ vérifiées (taille + empreinte SHA-256) avant install\n+ Mac : l'ancienne app est gardée si la MAJ échoue\n+ Icône de fenêtre corrigée\n\n- Fermeture silencieuse au démarrage (port occupé)\n- Installateur abîmé lancé quand le téléchargement coupe\n- Anciennes versions 2.7.x retirées (on repart à 1.0.0)\n```",
-  "notesApp": "Sécurité & stabilité :\n• Un site web ne peut plus piloter le Studio en cachette\n• Si le port 8787 est pris, le Studio passe sur un autre port et t'affiche le nouveau lien OBS\n• Les mises à jour sont vérifiées avant installation\n• Mac : ton Studio est gardé si une mise à jour échoue",
+  "version": "1.1.0",
+  "notes": "```diff\n@@ Studio Live 1.1.0 @@\n+ Nouveau jeu Avancé : Sky Rush (bêta)\n+ Jeux rangés en 2 catégories : Classique et Avancé\n+ Mises à jour en 1 clic, le Studio se relance tout seul\n```",
+  "notesApp": "• Nouveau jeu Avancé : Sky Rush (bêta)\n• Jeux rangés en 2 catégories : Classique et Avancé\n• Mises à jour en 1 clic, le Studio se relance tout seul",
   "winParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 122195877,
-  "winSha256": "a0cb47c3c51832651b4f08fbbe31a32ea4d192b905c63c9195cb611b752dbe4f",
+  "winSize": 122461563,
+  "winSha256": "291142b495b3b55b72ac83c7b458a04c89702fe04555b01742e97242b2647e0c",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127173756,
-  "macSha256": "9c08cb8e8dc2c92dcf5040fbc5b422626b9b0e6b3b8d6a6f1569366bea68202b",
+  "macSize": 127350487,
+  "macSha256": "fac536350b72c2f83911b98c71a55c094a0bac28092e109e4f89c3bceb49567b",
   "mac": "https://github.com/LakiOnTopp/studio-live-releases"
 }
