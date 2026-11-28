@@ -1,19 +1,19 @@
 {
   "version": "2.8.0",
-  "notes": "Grosse mise à jour : Studio Live 1.1.1.\n\n• Câble audio Studio Live : seul le son des jeux part sur le live\n• Le jeu s'affiche toujours au bon format, avec un dézoom réglable\n• Interface plus simple : juste l'essentiel pour lancer ton live\n• Affiches des jeux en entier",
+  "notes": "Grosse mise à jour : Studio Live 1.1.2.\n\n• Bouton « Installer le câble audio » directement dans le Studio\n• Sky Rush 1.0.2 : protégé par ta licence Studio Live",
   "winParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 123062911,
-  "winSha256": "dfea00bf88b209dfe3147697540566104f88225a936d4f533479fda5efbfa793",
+  "winSize": 123098737,
+  "winSha256": "bea825f381a0e516156c13fa3bbba012a1da5c6c363702c16e13d8edc0d4ae10",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127404270,
-  "macSha256": "3dca9e7912dca3ebc55771d389b871b3b9ca4a07433c77b8b00312373cf75a31",
+  "macSize": 127407406,
+  "macSha256": "99d4a98e864e9d56614391a0850b7c2d0c36420a3562723de0befb2361d7a871",
   "mac": "https://github.com/LakiOnTopp/studio-live-releases"
 }
