@@ -1,19 +1,19 @@
 {
   "version": "1.1.0",
-  "notes": "```diff\n@@ Studio Live 1.1.0 @@\n+ Nouveau look : la fenêtre est aux couleurs du Studio\n+ Mises à jour en 1 clic, le Studio se relance tout seul\n+ Barre de progression pendant le téléchargement\n```",
-  "notesApp": "• Nouveau look : la fenêtre est aux couleurs du Studio\n• Mises à jour en 1 clic, le Studio se relance tout seul\n• Barre de progression pendant le téléchargement",
+  "notes": "```diff\n@@ Studio Live 1.1.0 @@\n+ Nouveau jeu Avancé : Sky Rush (bêta)\n+ Jeux rangés en 2 catégories : Classique et Avancé\n+ Mises à jour en 1 clic, le Studio se relance tout seul\n```",
+  "notesApp": "• Nouveau jeu Avancé : Sky Rush (bêta)\n• Jeux rangés en 2 catégories : Classique et Avancé\n• Mises à jour en 1 clic, le Studio se relance tout seul",
   "winParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 122317416,
-  "winSha256": "d1bdb1774771fc198383d6b61cb395201e10910c4d65e54b47527c333a944b0c",
+  "winSize": 122461563,
+  "winSha256": "291142b495b3b55b72ac83c7b458a04c89702fe04555b01742e97242b2647e0c",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127231369,
-  "macSha256": "57ea54b19216fd875ee1182d48c27e3d55c6a3f8750a0053c1a29e340a33a709"
+  "macSize": 127350487,
+  "macSha256": "fac536350b72c2f83911b98c71a55c094a0bac28092e109e4f89c3bceb49567b"
 }
