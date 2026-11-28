@@ -1,20 +1,20 @@
 {
-  "version": "1.1.0",
-  "notes": "```diff\n@@ Studio Live 1.1.0 @@\n+ Nouveau jeu Avancé : Sky Rush (bêta)\n+ Jeux rangés en 2 catégories : Classique et Avancé\n+ Mises à jour en 1 clic, le Studio se relance tout seul\n```",
-  "notesApp": "• Nouveau jeu Avancé : Sky Rush (bêta)\n• Jeux rangés en 2 catégories : Classique et Avancé\n• Mises à jour en 1 clic, le Studio se relance tout seul",
+  "version": "1.1.1",
+  "notes": "```diff\n@@ Studio Live 1.1.1 @@\n+ Câble audio Studio Live : seul le son des jeux part sur le live\n+ Le jeu s'affiche toujours au bon format, avec un dézoom réglable\n+ Interface plus simple : juste l'essentiel pour lancer ton live\n+ Affiches des jeux en entier\n```",
+  "notesApp": "• Câble audio Studio Live : seul le son des jeux part sur le live\n• Le jeu s'affiche toujours au bon format, avec un dézoom réglable\n• Interface plus simple : juste l'essentiel pour lancer ton live\n• Affiches des jeux en entier",
   "winParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 122461563,
-  "winSha256": "291142b495b3b55b72ac83c7b458a04c89702fe04555b01742e97242b2647e0c",
+  "winSize": 123062911,
+  "winSha256": "dfea00bf88b209dfe3147697540566104f88225a936d4f533479fda5efbfa793",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127350487,
-  "macSha256": "fac536350b72c2f83911b98c71a55c094a0bac28092e109e4f89c3bceb49567b",
+  "macSize": 127404270,
+  "macSha256": "3dca9e7912dca3ebc55771d389b871b3b9ca4a07433c77b8b00312373cf75a31",
   "mac": "https://github.com/LakiOnTopp/studio-live-releases"
 }

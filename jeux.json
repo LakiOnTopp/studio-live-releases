@@ -1,14 +1,14 @@
 {
   "sky-rush": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "win": {
       "parts": [
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux/sky-rush/win/SkyRush.exe.00",
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux/sky-rush/win/SkyRush.exe.01",
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux/sky-rush/win/SkyRush.exe.02"
       ],
-      "size": 95352832,
-      "sha256": "3f787154334af0eed4d8a05a03b5c9f66bd96421425f90592e3d5f6b3d18599d",
+      "size": 95353584,
+      "sha256": "d534c932ab2754678ac8bff31cc3033e52c205bdb172a2a84cf78e482ccfebfe",
       "exe": "SkyRush.exe"
     },
     "mac": {
@@ -16,8 +16,8 @@
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux/sky-rush/mac/SkyRush-mac.zip.00",
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux/sky-rush/mac/SkyRush-mac.zip.01"
       ],
-      "size": 62925584,
-      "sha256": "1e2afa4a87d5aa16495d1266c0a91df35052d1212a5d597148bf598cab7e6716",
+      "size": 62926316,
+      "sha256": "9a346d8f1cc189e97c50689f2b1f48834580d67a43c41e4686da05d64fefabca",
       "app": "SkyRush.app",
       "bin": "Sky Rush"
     }
