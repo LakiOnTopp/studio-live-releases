@@ -1,0 +1,5 @@
+Studio Live — fichiers de versions (app compilée, pas de code source).
+
+- `latest.json` : version actuelle (lue par l'app 1.0.0+ et la notif Discord)
+- `version.json` : passerelle pour les anciennes apps 2.7.x
+- `archive/2.7.9/` : dernière version 2.7.x gardée en secours (non proposée aux mises à jour)

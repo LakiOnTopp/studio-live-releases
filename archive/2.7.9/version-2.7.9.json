@@ -1,0 +1,15 @@
+{
+  "version": "2.7.9",
+  "notes": "On garde seulement les jeux les plus aboutis (Armée et Maire) pour l'instant.",
+  "winParts": [
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/2.7.9/StudioLive-Installation.exe.00",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/2.7.9/StudioLive-Installation.exe.01",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/2.7.9/StudioLive-Installation.exe.02"
+  ],
+  "macParts": [
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/2.7.9/StudioLive-Mac-arm64.zip.00",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/2.7.9/StudioLive-Mac-arm64.zip.01",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/2.7.9/StudioLive-Mac-arm64.zip.02"
+  ],
+  "mac": "https://github.com/LakiOnTopp/studio-live-releases"
+}
