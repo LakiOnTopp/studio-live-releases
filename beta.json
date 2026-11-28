@@ -1,0 +1,19 @@
+{
+  "version": "1.1.0",
+  "notes": "```diff\n@@ Studio Live 1.1.0 @@\n+ Nouveau look : la fenêtre est aux couleurs du Studio\n+ Mises à jour en 1 clic, le Studio se relance tout seul\n+ Barre de progression pendant le téléchargement\n```",
+  "notesApp": "• Nouveau look : la fenêtre est aux couleurs du Studio\n• Mises à jour en 1 clic, le Studio se relance tout seul\n• Barre de progression pendant le téléchargement",
+  "winParts": [
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.00",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.01",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.02"
+  ],
+  "winSize": 122273357,
+  "winSha256": "1393dff1290bfe4d3e3f33e8131190719238d62309d37b59a35f2bab776e065b",
+  "macParts": [
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.00",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.01",
+    "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.02"
+  ],
+  "macSize": 127232507,
+  "macSha256": "ec02a069f7368ff3c439b6b0072f93e732fa9c6bdfc1a399e4fc8080b6573168"
+}
