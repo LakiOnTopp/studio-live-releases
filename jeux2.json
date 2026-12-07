@@ -1,14 +1,14 @@
 {
   "sky-rush": {
-    "version": "1.0.2",
+    "version": "1.0.4",
     "win": {
       "parts": [
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/sky-rush/win/SkyRush.exe.00",
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/sky-rush/win/SkyRush.exe.01",
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/sky-rush/win/SkyRush.exe.02"
       ],
-      "size": 95359856,
-      "sha256": "44335b4d3a875fe82320ad047c57d5cea207664eab37c93b308abbffda081a68",
+      "size": 95361472,
+      "sha256": "9aa60ceb199582fdd5ee567e036da15246e434079b5671e7a3886b17d5e31d07",
       "exe": "SkyRush.exe"
     },
     "mac": {
@@ -16,10 +16,32 @@
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/sky-rush/mac/SkyRush-mac.zip.00",
         "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/sky-rush/mac/SkyRush-mac.zip.01"
       ],
-      "size": 62919916,
-      "sha256": "417d14240b84f2a133f140fc812368fe44dd1cbaa78e6f9c0277c8dd14a5043f",
+      "size": 62921451,
+      "sha256": "78faff89f2143a99dddf39012302709e05b32d806eb76c142ae9d694142a836b",
       "app": "Sky Rush.app",
       "bin": "Sky Rush"
+    }
+  },
+  "le-chevalet": {
+    "version": "1.0.0",
+    "win": {
+      "parts": [
+        "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/le-chevalet/win/LeChevalet.exe.00",
+        "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/le-chevalet/win/LeChevalet.exe.01"
+      ],
+      "size": 84691920,
+      "sha256": "2b6c2d0dec4fa8b6bf02000b35c3a99b5073a9903a3744e3ea993ad5185a4267",
+      "exe": "LeChevalet.exe"
+    },
+    "mac": {
+      "parts": [
+        "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/le-chevalet/mac/LeChevalet-mac.zip.00",
+        "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/jeux2/le-chevalet/mac/LeChevalet-mac.zip.01"
+      ],
+      "size": 52392418,
+      "sha256": "be49c9daf0a050e67e1d5e7540adca4802c10b6fd98c8a4356ffe75904399483",
+      "app": "Le Chevalet.app",
+      "bin": "Le Chevalet"
     }
   }
 }

@@ -1,19 +1,19 @@
 {
   "version": "2.8.0",
-  "notes": "Grosse mise à jour : Studio Live 1.1.2.\n\n• Câble audio Studio Live : seul le son des jeux part sur le live\n• Le jeu s'affiche toujours au bon format, avec un dézoom réglable\n• Interface plus simple : juste l'essentiel pour lancer ton live\n• Affiches des jeux en entier\n• Sky Rush 1.0.2 : protégé par ta licence Studio Live",
+  "notes": "Grosse mise à jour : Studio Live 1.1.5.\n\n• Plusieurs lives en même temps : un TikTok LIVE Studio par live\n• Nouveau jeu : Le Chevalet, le peintre peint le portrait de tes spectateurs\n• Voix qui annonce les abonnés, les cadeaux et les moments du jeu\n• Coanimateur vocal qui réagit au chat (Gemini en option)\n• Interface plus simple, avec une fenêtre de réglages par jeu\n• Les vrais cadeaux TikTok s'affichent dans les jeux\n• Le son du jeu ne passe plus dans ton casque\n• Textes et réglages plus sûrs pour garder ton live recommandé par TikTok\n• Sky Rush plus fluide sur les petits PC\n• Live détecté plus vite",
   "winParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 123098737,
-  "winSha256": "bea825f381a0e516156c13fa3bbba012a1da5c6c363702c16e13d8edc0d4ae10",
+  "winSize": 123554395,
+  "winSha256": "98e060d6554ca1cc9142835b2d2b4ebcbabd21f51c57dfc2a8c96058ad38a591",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127407406,
-  "macSha256": "99d4a98e864e9d56614391a0850b7c2d0c36420a3562723de0befb2361d7a871",
+  "macSize": 131241333,
+  "macSha256": "461f068ded63355320f08e08c6845764fe8441978fd37d9c4fa527076c82c900",
   "mac": "https://github.com/LakiOnTopp/studio-live-releases"
 }
