@@ -1,19 +1,19 @@
 {
-  "version": "1.1.0",
-  "notes": "```diff\n@@ Studio Live 1.1.0 @@\n+ Nouveau jeu Avancé : Sky Rush (bêta)\n+ Jeux rangés en 2 catégories : Classique et Avancé\n+ Mises à jour en 1 clic, le Studio se relance tout seul\n```",
-  "notesApp": "• Nouveau jeu Avancé : Sky Rush (bêta)\n• Jeux rangés en 2 catégories : Classique et Avancé\n• Mises à jour en 1 clic, le Studio se relance tout seul",
+  "version": "1.1.6",
+  "notes": "```diff\n@@ Studio Live 1.1.6 @@\n+ Cadeaux, likes et messages du chat comptés juste\n+ Gros cadeaux à la chaîne : le jeu revient vite à l'écran\n+ Câble audio : ton live ne devient plus muet si le câble ne répond pas\n+ Bouton « Essayer le câble » dans Overlay : à faire une fois si tu utilises le câble\n```",
+  "notesApp": "• Cadeaux, likes et messages du chat comptés juste\n• Gros cadeaux à la chaîne : le jeu revient vite à l'écran\n• Câble audio : ton live ne devient plus muet si le câble ne répond pas\n• Bouton « Essayer le câble » dans Overlay : à faire une fois si tu utilises le câble",
   "winParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/win/StudioLive-Installation.exe.02"
   ],
-  "winSize": 122461563,
-  "winSha256": "291142b495b3b55b72ac83c7b458a04c89702fe04555b01742e97242b2647e0c",
+  "winSize": 123465936,
+  "winSha256": "8f00479650fd4a52bb1517665ce0a7737c53241263831610f842102013646bb6",
   "macParts": [
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.00",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.01",
     "https://raw.githubusercontent.com/LakiOnTopp/studio-live-releases/main/beta/mac/StudioLive-Mac-arm64.zip.02"
   ],
-  "macSize": 127350487,
-  "macSha256": "fac536350b72c2f83911b98c71a55c094a0bac28092e109e4f89c3bceb49567b"
+  "macSize": 126672738,
+  "macSha256": "a762c9038323e56b4ee46509dff9228bd3ee7de44709666ebbe674b65b25bb77"
 }
